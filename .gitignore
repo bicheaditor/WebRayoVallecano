@@ -1,0 +1,72 @@
+# ========== DEPENDENCIAS ==========
+node_modules/
+.pnpm-store/
+
+# ========== NEXT.JS ==========
+.next/
+out/
+export/
+.next/cache/
+
+# ========== TYPESCRIPT ==========
+# Build outputs
+*.js
+*.jsx
+*.tsbuildinfo
+dist/
+build/
+
+# ========== PRISMA 5 ==========
+# Generados automáticamente (NO subir)
+src/generated/
+prisma/generated/
+*.prisma/client
+
+# Logs de migración (opcionales)
+prisma/migrations/**/migration.sql.lock
+
+# ========== VARIABLES DE ENTORNO (SENSIBLES) ==========
+.env
+.env*.local
+*.local
+
+# EXCEPCIÓN: Permitir archivos de ejemplo
+!.env.example
+
+# ========== DOCKER ==========
+# Imágenes y volúmenes (no código)
+*.dockerignore
+docker-compose.override.yml
+
+# ========== SISTEMA OPERATIVO ==========
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ========== EDITORES / IDE ==========
+.idea/
+.vscode/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+
+# ========== TESTING / COBERTURA ==========
+coverage/
+.nyc_output/
+*.lcov
+
+# ========== LOGS Y DEBUG ==========
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ========== OTROS ==========
+# Carpeta de errores de TypeScript (si la usas)
+tsconfig.tsbuildinfo
+
+# Directorio de uploads si manejas archivos
+uploads/
+public/uploads/

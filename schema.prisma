@@ -1,0 +1,22 @@
+// prisma/schema.prisma
+
+datasource db {
+    provider = "postgresql"
+    url      = env("DATABASE_URL")
+}
+
+generator client {
+    provider = "prisma-client-js" // ← ¡Cambia esto!
+    output   = "../src/generated/prisma"
+}
+
+model Match {
+    id        Int      @id @default(autoincrement())
+    homeTeam  String
+    awayTeam  String
+    date      DateTime
+    stadium   String
+    ticketUrl String
+    isSoldOut Boolean  @default(false)
+    createdAt DateTime @default(now())
+}
